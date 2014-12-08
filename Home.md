@@ -183,7 +183,3 @@ using `VERBOSE=1` for more verbose output
 CC=`which clang` CXX=`which clang++` cmake ..
 VERBOSE=1 make
 ```
-
-### contributing
-
-Please contribute by submitting pull requests via GitHub.
