@@ -21,7 +21,7 @@ sudo apt-get install libstdc++ libstdc++-dev clang llvm llvm-dev
 There are several custom build requirements which we will build from the `build` directory:
 
 ```bash
-git clone git@github.com:amiller/shadow-plugin-bitcoin.git
+git clone git@github.com:shadow/shadow-plugin-bitcoin.git
 cd shadow-plugin-bitcoin
 mkdir build; cd build
 ```
