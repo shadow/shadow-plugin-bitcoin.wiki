@@ -1,6 +1,6 @@
 ## shadow-plugin-bitcoin wiki
 
-This wiki explains how to set up and use the Shadow plug-in that runs bitcoind. It can be used to run a private bitcoin network on a single machine using the Shadow discrete-event network simulator. For more information about Shadow, see https://shadow.github.io and https://github.com/shadow.
+This wiki explains how to set up and use the Shadow plug-in that runs [bitcoind](https://github.com/bitcoin/bitcoin). It can be used to run a private [bitcoin network](https://bitcoin.org/en/) on a single machine using the Shadow discrete-event network simulator. For more information about Shadow, see https://shadow.github.io and https://github.com/shadow.
 
 ## dependencies
 
