@@ -114,7 +114,7 @@ To run the most basic experiment, first generate the bitcoind data directories, 
 ```bash
 mkdir run
 cd run
-../src/bitcoind/shadow-bitcoind -y -i ../resource/shadow.config.xml -r 2 -t | grep -e "received: getaddr" -e "received: verack"
+../src/bitcoind/shadow-bitcoind -y -i ../resource/shadow.config.xml -r -t | grep -e "received: getaddr" -e "received: verack"
 ```
 
 ### more realistic examples
@@ -142,7 +142,7 @@ cd ../..
 Now we can run an experiment using the template we just created, where all nodes will share the backing datasets.
 
 ```bash
-../src/bitcoind/shadow-bitcoind -y -i ../resource/shadow.config.xml -r 2 -t -T initdata/dotbitcoin_template_120k
+../src/bitcoind/shadow-bitcoind -y -i ../resource/shadow.config.xml -r -t -T initdata/dotbitcoin_template_120k
 ```
 
 ## other potentially useful information
