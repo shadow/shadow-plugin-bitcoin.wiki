@@ -4,7 +4,7 @@ This wiki explains how to set up and use the Shadow plug-in that runs [bitcoind]
 
 ## dependencies
 
-After [installing Shadow and its dependencies](https://github.com/shadow/shadow/wiki/1-Installation-and-Setup): 
+You will need to [install Shadow and its dependencies](https://github.com/shadow/shadow/wiki/1-Installation-and-Setup), using Shadow version `1.10.2` (later versions of Shadow will not currently work with the bitcoin plug-in).
 
 Fedora:
 
