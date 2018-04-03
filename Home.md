@@ -121,13 +121,21 @@ cd run
 
 In order to run a more realistic large scale example, we need to prepare some initialization blockchain datasets. It's useful to launch these experiments with Bitcoin nodes that have already processed the blockchain up to some point in history. To conserve memory, we can have multiple nodes share a single copy of most of the blockchain database files.
 
-First create the dir structure:
+Download the backing file to your home directory:
+
+```bash
+cd ~
+wget https://github.com/shadow/shadow-plugin-bitcoin/releases/download/v1.10.0/dotbitcoin_backing_120k.tar.xz
+tar xJf dotbitcoin_backing_120k.tar.xz
+```
+
+Create the dir structure:
 
 ```bash
 mkdir initdata
 cd initdata
 mkdir pristine # will hold the single copy of the blockchain datasets
-cp -R /storage/dotbitcoin_backing_120k pristine/.
+cp -R ~/dotbitcoin_backing_120k pristine/.
 mkdir dotbitcoin_template_120k
 cd dotbitcoin_template_120k
 ```
